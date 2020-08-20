@@ -17,6 +17,7 @@ Preparación.
 
 3_ borrar el “boot.firm” del luma, luego poner el godmode9.firm a en la raíz de la sd, después cambiar el nombre del “godmode9” a “boot”.
 Luego de esto vamos a la consola, y encendemos normalmente (sino sale el godmode9 usar el imán). Los siguientes pasos son para una nand si usas CTRTransfer usar este link y tutorial. http://3ds.hack.guide/es_ES/ctrtransfer.html
+
 Los que tienen Arm9loaderhax, no se le ejecutara, deben de hacer el tutorial de pasar A9LH a boot9strap. Y si esta brickeada luego de pasar a boot9 hacer el tutorial CTR o el restaurar nand. Depende de que dispongan.
 
 (Si tienen arm9loaderhax os dejo un link de mega con los archivos preparados, solo deben de ejecutar el safebs9instalaller presionando “POWER” mas “Start”, luego esparar que cargue y hacer el código de cruceta que les piden. https://mega.nz/file/8wVFUCKD#iIZRrkEsbmVIjnHnWgB-lSoRQmpXdecPmipDl4pQkOw)
@@ -40,4 +41,5 @@ Luego sacar la sd y meter el “boot.firm” del luma, luego entrar la sd  y la 
 Para los que quieran contactarme por lo que dije mas arriba me os dejo el discord donde estoy
 https://discord.gg/dWA7nsC
 
-y mi nombre de Usuario es RolanRD#5834 me apode A9LH pero por si no quieren entrar ahí les dejo mi nombre.
+y mi nombre de Usuario es RolanRD#5834 me apode A9LH pero por si no quieren entrar ahí les dejo mi nombre. Agradecimientos a DH por darme la idea.
+
