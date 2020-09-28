@@ -1,0 +1,3 @@
+Desde que vi un método de hackeo donde usaron el safebs9intalaller.firm, me dio la idea de usarlo para el desbrick en la consola.
+Mis pruebas con el godmode9 me han relevado varios datos interesantes incluyendo el poder ver  una nand brickeada. Lo que vi en esa nand era de esperarse, el brick o es una completa destrucción del sistema sino una destrucción parcial de esta, digamos que 20% o menos esta dañado, lo que se daña son las funciones del sistema ósea de 7 mil a 20 cifras de esta, el hack sigue intacto por lo que ejecución y lectura de la sd aun están, esto hace que sea posible ejecutar godmode9 nombrándolo "Boot" para que el hack pueda ejecutarlo sin problemas.
+La restauracion de la nand no es mas que una reactivacion a  las funciones dañadas de la consola.
